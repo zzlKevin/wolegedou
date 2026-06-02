@@ -1,0 +1,55 @@
+
+FX_SaoGuang.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+02/01
+  rotate: false
+  xy: 1, 70
+  size: 47, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+SG1
+  rotate: true
+  xy: 49, 83
+  size: 81, 45
+  orig: 81, 45
+  offset: 0, 0
+  index: -1
+XG1
+  rotate: true
+  xy: 84, 168
+  size: 81, 45
+  orig: 81, 45
+  offset: 0, 0
+  index: -1
+XX1
+  rotate: true
+  xy: 1, 7
+  size: 62, 61
+  orig: 74, 75
+  offset: 6, 7
+  index: -1
+XX2
+  rotate: false
+  xy: 1, 165
+  size: 82, 84
+  orig: 96, 97
+  offset: 6, 6
+  index: -1
+YG1
+  rotate: false
+  xy: 63, 1
+  size: 45, 81
+  orig: 45, 81
+  offset: 0, 0
+  index: -1
+ZG1
+  rotate: false
+  xy: 95, 86
+  size: 45, 81
+  orig: 45, 81
+  offset: 0, 0
+  index: -1

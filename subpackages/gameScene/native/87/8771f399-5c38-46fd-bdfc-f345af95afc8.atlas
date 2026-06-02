@@ -1,0 +1,41 @@
+
+FX_CiTie.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+  rotate: false
+  xy: 446, 62
+  size: 72, 72
+  orig: 78, 78
+  offset: 3, 3
+  index: -1
+dian01
+  rotate: false
+  xy: 446, 135
+  size: 118, 118
+  orig: 500, 500
+  offset: 191, 191
+  index: -1
+huan
+  rotate: false
+  xy: 1, 1
+  size: 252, 252
+  orig: 256, 256
+  offset: 2, 2
+  index: -1
+xian
+  rotate: false
+  xy: 254, 18
+  size: 256, 38
+  orig: 256, 128
+  offset: 0, 45
+  index: -1
+xitishi
+  rotate: false
+  xy: 254, 57
+  size: 191, 196
+  orig: 200, 200
+  offset: 4, 2
+  index: -1

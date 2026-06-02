@@ -1,0 +1,13 @@
+
+ss.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/icon_hand
+  rotate: false
+  xy: 2, 2
+  size: 91, 96
+  orig: 91, 96
+  offset: 0, 0
+  index: -1

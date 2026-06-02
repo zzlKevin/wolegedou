@@ -1,0 +1,20 @@
+
+FX_QingChu.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hui
+  rotate: false
+  xy: 1, 1
+  size: 255, 245
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+shaoba
+  rotate: false
+  xy: 257, 46
+  size: 169, 200
+  orig: 200, 200
+  offset: 14, 0
+  index: -1
