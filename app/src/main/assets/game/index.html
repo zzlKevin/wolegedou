@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Game</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+<!-- 1. 先注入 wx 环境模拟脚本 -->
+<script src="wx-mock.js"></script>
+
+<!-- 2. 注入简易 require 模拟 -->
+<script>
+    window.require = function(path) {
+        if (path === './cocos-js/game' || path === './cocos-js/game.js') {
+            // 忽略，因为我们在下面直接通过 script 标签全量加载了
+            return;
+        }
+        console.warn('Unresolved require: ' + path);
+    }
+</script>
+
+<!-- 3. 直接加载 Cocos 打包出来的主逻辑文件 -->
+<script src="cocos-js/game.js"></script>
+</body>
+</html>
